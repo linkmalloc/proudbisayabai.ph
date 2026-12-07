@@ -3,29 +3,32 @@ author: Kaiser Jan Fuentes
 author2: ''
 layout: post
 title: UP student’s death prompts call for swift, thorough investigation
-description: Authorities and the University of the Philippines (UP) are being urged to establish the circumstances surrounding the death of a 19-year-old Diliman student whose family is awaiting autopsy results after reporting the case to police.
+description: Authorities and the University of the Philippines (UP) are being urged
+  to establish the circumstances surrounding the death of a 19-year-old Diliman student
+  whose family is awaiting autopsy results after reporting the case to police.
 categories:
-  - story
+- story
 tags:
-  - University of the Philippines
-  - Anti-Hazing Law
+- University of the Philippines
+- Anti-Hazing Law
 views: '0'
 img_big_1000x600: https://d1rl40o93nnuyl.cloudfront.net/posts/3638/9584c11796630513-1.jpeg
 img_big_3000x1144: https://d1rl40o93nnuyl.cloudfront.net/posts/3638/9584c11796630513-1.jpeg
 img_500x500: https://d1rl40o93nnuyl.cloudfront.net/posts/3638/9584c11796630513-1.jpeg
-img_500_1: null
-img_500_2: null
-img_500_3: null
-img_500_4: null
-img_500_5: null
+img_500_1:
+img_500_2:
+img_500_3:
+img_500_4:
+img_500_5:
 photo_credit: ''
 photo_credit_link: ''
 editor: PBB Admin
 read_time: 2 minutes
-published: true
+published: false
 published_at: '2026-12-07T08:01:55.135Z'
 pbb_post_id: 3638
 ---
+
 
 Authorities and the University of the Philippines (UP) are being urged to establish the circumstances surrounding the death of a 19-year-old Diliman student whose family is awaiting autopsy results after reporting the case to police.
 
