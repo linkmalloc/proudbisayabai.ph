@@ -5,7 +5,7 @@ layout: post
 title: Baricuatro defends personal wealth, urges public to focus on governance
 description: Cebu Governor Pamela Baricuatro has defended her personal wealth amid public discussions about her watches, bags and other belongings, challenging critics to focus instead on how government officials exercise their authority and manage public funds.
 categories:
-  - story
+  - news
 tags:
   - Pam Baricuatro
   - Personal wealth
