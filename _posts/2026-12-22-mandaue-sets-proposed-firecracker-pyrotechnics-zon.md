@@ -53,7 +53,7 @@ Vendors who violate the designated selling areas may face permit confiscation an
 
 The city's regulations are covered by an executive order issued by Mayor Thadeo Jovito “Jonkie” Ouano, which prohibits individuals and businesses from engaging in the wholesale and retail sale or trading of firecrackers without a BFP safety permit and a permit to sell from the City Mayor's Office.
 
-The order also reinforces City Ordinance No. 11-2009-491, which limits the sale, vending and display of fireworks products to designated areas.
+The order also reinforces City Ordinance No. [11-2009-491](tel:11-2009-491), which limits the sale, vending and display of fireworks products to designated areas.
 
 Among the locations allowed under the ordinance are vacant lots in the North Reclamation Area, provided they are at least 50 meters away from inhabited buildings, schools, churches and public places.
 
@@ -65,6 +65,6 @@ The executive order also covers the use of firecrackers and pyrotechnic devices 
 
 The Mandaue City Police Office (MCPO) was tasked with ensuring the order's implementation.
 
-The order, which took effect immediately upon its signing on December 7, also provides that permit fees and penalties for violations will be governed by City Ordinance No. 11-2009-491 and other applicable national laws.
+The order, which took effect immediately upon its signing on December 7, also provides that permit fees and penalties for violations will be governed by City Ordinance No. [11-2009-491](tel:11-2009-491) and other applicable national laws.
 
 It cited the need to prevent accidents, injuries and property damage, in line with the local government's responsibility under Section 16 of the Local Government Code to protect public safety and general welfare.
