@@ -10,7 +10,6 @@ tags:
   - dump truck driver
   - police custody
   - crash
-  - \
 views: '0'
 img_big_1000x600: https://d1rl40o93nnuyl.cloudfront.net/posts/3741/7ca37d1797913606-1.jpg
 img_big_3000x1144: https://d1rl40o93nnuyl.cloudfront.net/posts/3741/7ca37d1797913606-1.jpg
