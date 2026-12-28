@@ -104,7 +104,3 @@ The fluvial and solemn foot processions are set for January 16, a day before the
   
 
 The awarding ceremonies will be held on January 18 at the Cebu City Sports Center.
-
-  
-
-Photo by Jacq Hernandez
