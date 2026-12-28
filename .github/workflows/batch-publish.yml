@@ -41,7 +41,7 @@ jobs:
 
       - name: Build Jekyll Site
         run: |
-          # Without pipefail, tee hides a failed build and a broken site gets deployed
+          # Stop here if the Jekyll build fails, so a broken site is never deployed
           set -o pipefail
           if [ "${{ inputs.full_build }}" = "true" ]; then
             echo "Running full build with profile..."
